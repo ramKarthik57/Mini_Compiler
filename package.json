@@ -1,0 +1,22 @@
+{
+  "name": "mini-compiler",
+  "version": "1.0.0",
+  "description": "Visual Compilation Pipeline for C-Style Loops",
+  "main": "js/app.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "compiler",
+    "parser",
+    "lexer",
+    "stack-machine",
+    "visualization"
+  ],
+  "author": "ramKarthik57",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

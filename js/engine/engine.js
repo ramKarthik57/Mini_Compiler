@@ -639,3 +639,17 @@ const TEST_CASES = [
   { id: 14, code: 'for(i=0 i<10) { for(j=0; j<5; j++) { break } }', desc: 'Multiple Syntax Errors', cat: 'error' },
   { id: 15, code: 'for(i=0; i<5; i++) { break continue; }', desc: 'Missing semicolons control flow', cat: 'error' },
 ];
+
+if (typeof module !== 'undefined' && typeof module.exports !== 'undefined') {
+  module.exports = {
+    TT,
+    Token,
+    Lexer,
+    Parser,
+    SemanticAnalyzer,
+    IRGenerator,
+    Optimizer,
+    CodeGenerator,
+    TEST_CASES
+  };
+}
